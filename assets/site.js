@@ -57,13 +57,23 @@
       var a = (state.page - 1) * PAGE, b = a + PAGE;
       for (var i = 0; i < cards.length; i++) cards[i].style.display = 'none';
       for (var k = a; k < b && k < v.length; k++) v[k].style.display = '';
-      var np = document.getElementById('npairs'), nl = document.getElementById('nlabels');
-      if (np) np.textContent = v.length;
-      if (nl) nl.textContent = new Set(v.map(function (c) { return c.dataset.brand; })).size;
+      // The hero sentence states the catalogue and never changes. A filtered
+      // count goes on its own line, and only while a filter is on.
+      var fs = document.getElementById('browse-result');
+      if (fs) {
+        if (state.brand || state.shape) {
+          fs.hidden = false;
+          fs.textContent = v.length + ' pairs \u00b7 from ' +
+            new Set(v.map(function (c) { return c.dataset.brand; })).size + ' labels';
+        } else {
+          fs.hidden = true;
+          fs.textContent = '';
+        }
+      }
       var pager = document.getElementById('pager');
       if (pager) {
         pager.innerHTML = pages > 1 ? v.length && Array.from({ length: pages }, function (_, n) {
-          return '<button type="button" class="chip' + (n + 1 === state.page ? ' on' : '') + '" data-page="' + (n + 1) + '">' + (n + 1) + '</button>';
+          return '<a class="page-btn' + (n + 1 === state.page ? ' on' : '') + '" href="#" data-page="' + (n + 1) + '">' + (n + 1) + '</a>';
         }).join('') : '';
       }
       paintChips();
@@ -77,16 +87,24 @@
       try { history.replaceState(null, '', s ? '?' + s : location.pathname); } catch (e) {}
     }
 
-    document.getElementById('brandchips').addEventListener('click', function (e) {
-      var t = e.target.closest('.chip'); if (!t) return;
-      state.brand = t.dataset.brand || ''; state.page = 1; render();
+    document.addEventListener('click', function (e) {
+      var more = e.target.closest('[data-more]');
+      if (more) { more.style.display = 'none'; var ex = document.querySelectorAll('.tile.extra'); for (var i = 0; i < ex.length; i++) ex[i].hidden = false; return; }
+      var t = e.target.closest('[data-f]');
+      if (!t) return;
+      e.preventDefault();
+      var kv = t.getAttribute('data-f').split('|');
+      if (kv[0] === 'all') { state.brand = ''; state.shape = ''; }
+      else if (kv[0] === 'brand') { state.brand = (state.brand === kv[1] ? '' : kv[1]); }
+      else if (kv[0] === 'shape') { state.shape = (state.shape === kv[1] ? '' : kv[1]); }
+      else { return; }   // gender tiles: no per-pair data in this export
+      state.page = 1;
+      render();
     });
-    document.getElementById('shapechips').addEventListener('click', function (e) {
-      var t = e.target.closest('.chip'); if (!t) return;
-      state.shape = t.dataset.shape || ''; state.page = 1; render();
-    });
-    document.getElementById('pager').addEventListener('click', function (e) {
-      var t = e.target.closest('[data-page]'); if (!t) return;
+    document.addEventListener('click', function (e) {
+      var t = e.target.closest('[data-page]');
+      if (!t) return;
+      e.preventDefault();
       state.page = parseInt(t.dataset.page, 10) || 1;
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -101,13 +119,13 @@
       var labelsTpl = document.getElementById('fitlabels');
       var headTpl = document.getElementById('fithead');
 
-      function unit(vals) {
-        var n = vals.map(Number).filter(isFinite).sort(function (x, y) { return x - y; });
-        if (!n.length) return 'cm';
-        return n[Math.floor(n.length / 2)] < 60 ? 'in' : 'cm';
-      }
+      // The fit answers only where the label states its unit. Everything else keeps
+      // the label's chart on the product page and gets no size from us: nothing here
+      // guesses a unit from the size of the numbers or from the ratio between the
+      // waist row and the size column.
       function match(it, w) {
-        var sizes = it[5], vals = it[6], skip = it[7] || [], u = unit(vals), best = null, bd = Infinity;
+        var sizes = it[5], vals = it[6], skip = it[7] || [], u = it[8], best = null, bd = Infinity;
+        if (!u) return null;
         for (var i = 0; i < sizes.length; i++) {
           if (skip.indexOf(sizes[i]) >= 0) continue;
           var p = Number(vals[i]);
