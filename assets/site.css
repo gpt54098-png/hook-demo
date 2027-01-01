@@ -455,9 +455,13 @@ button.chip:hover{border-color:rgba(179,148,92,.6)}
 .browse-result { display: block; width: 100%; margin: 16px 0 0; font-size: 12.5px; color: var(--gold-light); letter-spacing: .02em; }
 .pager-info { margin: 18px 0 0; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 /* ---- header spec, final: 60px bar, one hairline, two trust facts, no box round the mark */
-header.bar { height: 60px; min-height: 60px; align-items: center; border-bottom: 1px solid rgba(11,11,12,.16); }
+header.bar { height: 60px; min-height: 60px; align-items: center; border-bottom: 1px solid rgba(242,239,233,.16); }
 .bar nav { font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; }
 .bar-mark, .bar-mark:hover { background: none; border: 0; border-radius: 0; box-shadow: none; padding: 0; }
 .wordmark { width: 104px; height: auto; }
 .trust { font-size: 10px; }
 .bagcount { color: #B3945C; margin-left: 6px; font-weight: 400; }
+
+/* the hairline sits under the bar, the two facts below it; the page line sits with the pager */
+.trust { border-bottom: 0 !important; }
+.pager-info { order: 9; }
