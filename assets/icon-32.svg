@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="HOOK">
+<g transform="translate(4.00,8.80) scale(0.1440)">
+<defs><mask id="imL" maskUnits="userSpaceOnUse" x="-40" y="-40" width="300" height="180"><rect x="-40" y="-40" width="300" height="180" fill="#fff"/><path d="M 89.67 84.08 A 43.50 43.50 0 0 1 78.40 70.63" fill="none" stroke="#000" stroke-width="17.4" stroke-linecap="butt"/></mask><mask id="imR" maskUnits="userSpaceOnUse" x="-40" y="-40" width="300" height="180"><rect x="-40" y="-40" width="300" height="180" fill="#fff"/><path d="M 77.03 15.92 A 43.50 43.50 0 0 1 88.30 29.37" fill="none" stroke="#000" stroke-width="17.4" stroke-linecap="butt"/></mask></defs><g fill="none" stroke="currentColor"><circle cx="50.0" cy="50.0" r="43.5" stroke-width="13.0" mask="url(#imL)"/><circle cx="116.7" cy="50.0" r="43.5" stroke-width="13.0" mask="url(#imR)"/></g>
+</g></svg>

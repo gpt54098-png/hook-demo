@@ -51,7 +51,18 @@
       for (var j = 0; j < sc.length; j++) sc[j].classList.toggle('on', (sc[j].dataset.shape || '') === state.shape);
     }
 
-    function render(push) {
+    // the bag count rides in the header, in gold
+  function bagcount() {
+    var n = bag().reduce(function (s, l) { return s + (l.qty || 1); }, 0);
+    document.querySelectorAll('.bar-right a').forEach(function (a) {
+      var b = a.querySelector('.bagcount');
+      if (!n) { if (b) b.remove(); return; }
+      if (!b) { b = document.createElement('b'); b.className = 'bagcount'; a.appendChild(b); }
+      b.textContent = n;
+    });
+  }
+
+  function render(push) {
       var v = shown();
       var pages = Math.max(1, Math.ceil(v.length / PAGE));
       if (state.page > pages) state.page = pages;
@@ -60,9 +71,13 @@
       for (var k = a; k < b && k < v.length; k++) v[k].style.display = '';
       // The hero sentence states the catalogue and never changes. A filtered
       // count goes on its own line, and only while a filter is on.
+      // one number at a time: the panel's own count stands when nothing is filtered,
+      // the result line takes over below the tiles when something is
       var fs = document.getElementById('browse-result');
+      var total = document.querySelector('.browse-total');
+      var active = state.brand || state.shape || state.g;
       if (fs) {
-        if (state.brand || state.shape || state.g) {
+        if (active) {
           fs.hidden = false;
           fs.textContent = v.length + ' pairs \u00b7 from ' +
             new Set(v.map(function (c) { return c.dataset.brand; })).size + ' labels';
@@ -71,6 +86,9 @@
           fs.textContent = '';
         }
       }
+      if (total) total.style.display = active ? 'none' : '';
+      var pi = document.getElementById('pagerinfo');
+      if (pi) pi.textContent = pages > 1 ? 'page ' + state.page + ' of ' + pages : '';
       var pager = document.getElementById('pager');
       if (pager) {
         pager.innerHTML = pages > 1 ? v.length && Array.from({ length: pages }, function (_, n) {
@@ -97,11 +115,15 @@
       var kv = t.getAttribute('data-f').split('|');
       if (kv[0] === 'all') { state.brand = ''; state.shape = ''; state.g = ''; }
       else if (kv[0] === 'brand') { state.brand = (state.brand === kv[1] ? '' : kv[1]); }
-      else if (kv[0] === 'shape') { state.shape = (state.shape === kv[1] ? '' : kv[1]); }
+      else if (kv[0] === 'shape') {
+        var val = t.getAttribute('data-ns') ? 'not-stated-by-the-label' : kv[1];
+        state.shape = (state.shape === val ? '' : val);
+      }
       else if (kv[0] === 'g') { state.g = (state.g === kv[1] ? '' : kv[1]); }
       else { return; }
       state.page = 1;
       render();
+  bagcount();
     });
     document.addEventListener('click', function (e) {
       var t = e.target.closest('[data-page]');
