@@ -392,6 +392,6 @@
     nav();
   }
 
-  nav();
   bagcount();
+  try { nav(); } catch (e) {}
 })();
