@@ -465,4 +465,4 @@ header.bar { height: 60px; min-height: 60px; align-items: center; border-bottom:
 /* the hairline sits under the bar, the two facts below it; the page line sits with the pager */
 .trust { border-bottom: 0 !important; }
 .pager-info { order: 4; }
-.browse-result { order: 4; }
+.browse-result { order: 3; }
