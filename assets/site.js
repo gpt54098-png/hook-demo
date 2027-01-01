@@ -9,6 +9,9 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
     return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function bag() { return read(BAG, []); }
+  // one normal form for both sides: the tile carries a URL-encoded label, the card the label itself
+  function dv(s) { try { return decodeURIComponent(String(s).replace(/\+/g, ' ')); } catch (e) { return String(s); } }
+  function nz(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
   function units() { return bag().reduce(function (n, l) { return n + l.qty; }, 0); }
   function shipFor(sub) { return sub >= FREE ? 0 : SHIP; }
   function pic(u) { return /^https?:/.test(u) ? u : '../' + u; }
@@ -39,7 +42,7 @@
 
     function shown() {
       return cards.filter(function (c) {
-        return (!state.brand || c.dataset.brand === state.brand) && (!state.shape || c.dataset.shape === state.shape) &&
+        return (!state.brand || nz(c.dataset.brand) === nz(state.brand)) && (!state.shape || c.dataset.shape === state.shape) &&
           (!state.g || c.dataset.g === state.g);
       });
     }
@@ -114,7 +117,7 @@
       e.preventDefault();
       var kv = t.getAttribute('data-f').split('|');
       if (kv[0] === 'all') { state.brand = ''; state.shape = ''; state.g = ''; }
-      else if (kv[0] === 'brand') { state.brand = (state.brand === kv[1] ? '' : kv[1]); }
+      else if (kv[0] === 'brand') { var b = dv(kv[1]); state.brand = (state.brand === b ? '' : b); }
       else if (kv[0] === 'shape') {
         var val = t.getAttribute('data-ns') ? 'not-stated-by-the-label' : kv[1];
         state.shape = (state.shape === val ? '' : val);
