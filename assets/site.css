@@ -466,3 +466,4 @@ header.bar { height: 60px; min-height: 60px; align-items: center; border-bottom:
 .trust { border-bottom: 0 !important; }
 .pager-info { order: 4; }
 .browse-result { order: 3; }
+.fit-under { order: 3; }

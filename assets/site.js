@@ -25,7 +25,7 @@
   function dv(s) { try { return decodeURIComponent(String(s).replace(/\+/g, ' ')); } catch (e) { return String(s); } }
   function nz(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
   function units() { return bag().reduce(function (n, l) { return n + l.qty; }, 0); }
-  function shipFor(sub) { return sub >= FREE ? 0 : SHIP; }
+  function shipFor(labels) { return SHIP * Math.max(0, labels - 1); }
   function pic(u) { return /^https?:/.test(u) ? u : '../' + u; }
 
   function dates(min, max) {
@@ -108,7 +108,7 @@
       var w = document.getElementById('waist');
       if (w && w.value) params.set('w', w.value);
       var s = params.toString();
-      try { history.replaceState(null, '', s ? '?' + s : location.pathname); } catch (e) {}
+      try { history.replaceState(null, '', (s ? '?' + s : location.pathname) + location.hash); } catch (e) {}
     }
 
     document.addEventListener('click', function (e) {
@@ -251,7 +251,7 @@
       brands.forEach(function (b) {
         var sub = 0;
         lines.filter(function (l) { return l.brand === b; }).forEach(function (l) { sub += l.price * l.qty; });
-        itemsTotal += sub; shipping += shipFor(sub);
+        itemsTotal += sub;
         html += '<div class="parcel"><div class="top"><span class="eyebrow">' + esc(b) + '</span>' +
           '<span class="status neutral">Ships on its own</span></div>';
         lines.filter(function (l) { return l.brand === b; }).forEach(function (l) {
@@ -265,6 +265,7 @@
         });
         html += '</div>';
       });
+      shipping = shipFor(brands.length);
       html += '<div class="totals"><div class="r"><span class="muted">Items</span><span>' + money(itemsTotal) + '</span></div>' +
         '<div class="r"><span class="muted">Shipping, ' + (brands.length > 1 ? brands.length + ' parcels' : 'one parcel') + '</span><span>' +
         (shipping === 0 ? 'Free' : money(shipping)) + '</span></div>' +
@@ -307,7 +308,7 @@
       brands.forEach(function (b) {
         var sub = 0;
         lines.filter(function (l) { return l.brand === b; }).forEach(function (l) { sub += l.price * l.qty; });
-        itemsTotal += sub; shipping += shipFor(sub);
+        itemsTotal += sub;
         html += '<div class="parcel"><div class="top"><span class="eyebrow">' + esc(b) + '</span>' +
           '<span class="status neutral">Ships on its own</span></div>';
         lines.filter(function (l) { return l.brand === b; }).forEach(function (l) {
@@ -320,6 +321,7 @@
         });
         html += '</div>';
       });
+      shipping = shipFor(brands.length);
       document.getElementById('colines').innerHTML = html;
       document.getElementById('cototals').innerHTML =
         '<div class="r"><span class="muted">Items</span><span>' + money(itemsTotal) + '</span></div>' +
@@ -396,4 +398,11 @@
 
   bagcount();
   try { nav(); } catch (e) {}
+  if (location.hash) {
+    var target = location.hash;
+    setTimeout(function () {
+      var el = document.getElementById(target.replace('#', ''));
+      if (el) el.scrollIntoView({ block: 'start' });
+    }, 120);
+  }
 })();
