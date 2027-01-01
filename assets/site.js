@@ -30,7 +30,7 @@
   var grid = document.getElementById('grid');
   if (grid) {
     var cards = [].slice.call(grid.children);
-    var state = { brand: '', shape: '', page: 1 };
+    var state = { brand: '', shape: '', g: '', page: 1 };
     var PAGE = 24;
     var q = new URLSearchParams(location.search);
     state.brand = q.get('brand') || '';
@@ -39,7 +39,8 @@
 
     function shown() {
       return cards.filter(function (c) {
-        return (!state.brand || c.dataset.brand === state.brand) && (!state.shape || c.dataset.shape === state.shape);
+        return (!state.brand || c.dataset.brand === state.brand) && (!state.shape || c.dataset.shape === state.shape) &&
+          (!state.g || c.dataset.g === state.g);
       });
     }
 
@@ -61,7 +62,7 @@
       // count goes on its own line, and only while a filter is on.
       var fs = document.getElementById('browse-result');
       if (fs) {
-        if (state.brand || state.shape) {
+        if (state.brand || state.shape || state.g) {
           fs.hidden = false;
           fs.textContent = v.length + ' pairs \u00b7 from ' +
             new Set(v.map(function (c) { return c.dataset.brand; })).size + ' labels';
@@ -94,10 +95,11 @@
       if (!t) return;
       e.preventDefault();
       var kv = t.getAttribute('data-f').split('|');
-      if (kv[0] === 'all') { state.brand = ''; state.shape = ''; }
+      if (kv[0] === 'all') { state.brand = ''; state.shape = ''; state.g = ''; }
       else if (kv[0] === 'brand') { state.brand = (state.brand === kv[1] ? '' : kv[1]); }
       else if (kv[0] === 'shape') { state.shape = (state.shape === kv[1] ? '' : kv[1]); }
-      else { return; }   // gender tiles: no per-pair data in this export
+      else if (kv[0] === 'g') { state.g = (state.g === kv[1] ? '' : kv[1]); }
+      else { return; }
       state.page = 1;
       render();
     });

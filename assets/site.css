@@ -420,9 +420,11 @@ footer { border-top: 1px solid var(--line); padding: 22px 20px 40px; color: var(
 .shop .grid { order: 3; }
 .shop .pager, .shop .fit-under, .shop .note { order: 4; }
 @media (max-width: 759px) {
-  .shop-hero { order: 3; }
-  .shop .browse { order: 1; }
-  .shop .grid { order: 2; }
+  /* the manifesto stays first: with 390 cards below it, a hero ordered after the
+     grid is 14,000px down the page and nobody sees what the shop is */
+  .shop-hero { order: 1; }
+  .shop .browse { order: 2; }
+  .shop .grid { order: 3; }
 }
 /* a removed gender tile lets the remaining ones fill the row */
 .forrow { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); }
