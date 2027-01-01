@@ -26,15 +26,6 @@
     for (var i = 0; i < els.length; i++) els[i].textContent = n ? 'Bag (' + n + ')' : 'Bag';
   }
 
-  // Delivery dates are baked at build time; keep them current from the lead days.
-  var leadEls = document.querySelectorAll('[data-lead]');
-  for (var i = 0; i < leadEls.length; i++) {
-    var m = /^(\d+)-(\d+)$/.exec(leadEls[i].getAttribute('data-lead'));
-    if (!m) continue;
-    var t = dates(+m[1], +m[2]);
-    leadEls[i].textContent = leadEls[i].className.indexOf('ship') >= 0 ? t : t + ' \u00b7 ' + m[1] + '\u2013' + m[2] + ' days';
-  }
-
   // ---------------------------------------------------------------- shop
   var grid = document.getElementById('grid');
   if (grid) {
@@ -104,9 +95,11 @@
     // ------------------------------------------------------------ fit
     var fitEl = document.getElementById('fitdata');
     if (fitEl) {
-      var data = JSON.parse(fitEl.textContent);
-      var items = data.items, allBrands = data.brands;
+      var items = JSON.parse(fitEl.textContent).items;
       var input = document.getElementById('waist'), box = document.getElementById('fitresults');
+      var h2 = document.querySelector('#fit .fit-h'), lead = document.getElementById('fitlead');
+      var labelsTpl = document.getElementById('fitlabels');
+      var headTpl = document.getElementById('fithead');
 
       function unit(vals) {
         var n = vals.map(Number).filter(isFinite).sort(function (x, y) { return x - y; });
@@ -124,55 +117,47 @@
         if (!best || bd > 3.5) return null;
         return best;
       }
-      function range(it) {
-        var vals = it[6].map(Number).filter(isFinite), u = unit(it[6]);
-        if (!vals.length) return null;
-        var c = function (n) { return Math.round(u === 'in' ? n * 2.54 : n); };
-        return { min: c(Math.min.apply(null, vals)), max: c(Math.max.apply(null, vals)) };
-      }
+      function article(n) { return /^(8|11|18)/.test(String(n)) ? 'an' : 'a'; }
 
       function run() {
         var w = Number(input.value);
-        if (!isFinite(w) || w <= 45 || w >= 160) { box.hidden = true; box.innerHTML = ''; document.getElementById('fit').classList.remove('fit-done'); return; }
+        var ready = isFinite(w) && w > 45 && w < 160;
+        document.getElementById('fit').classList.toggle('fit-done', ready);
+        if (h2) h2.style.display = ready ? 'none' : '';
+        if (lead) lead.style.display = ready ? 'none' : '';
+        if (!ready) { box.hidden = true; box.innerHTML = ''; return; }
         var hits = [];
         for (var i = 0; i < items.length; i++) {
           var m = match(items[i], w);
           if (m) hits.push({ it: items[i], m: m });
         }
-        var labels = allBrands.map(function (b) {
-          var has = false, lo = Infinity, hi = -Infinity;
-          for (var j = 0; j < items.length; j++) {
-            if (items[j][2] !== b) continue;
-            var r = range(items[j]);
-            if (r) { has = true; lo = Math.min(lo, r.min); hi = Math.max(hi, r.max); }
-          }
-          return { label: b, has: has, lo: lo, hi: hi };
-        }).sort(function (a, b) { return (b.has - a.has) || a.label.localeCompare(b.label); });
-
-        var html = '<p class="small" style="margin-bottom:10px">' + (hits.length
-          ? hits.length + ' pair' + (hits.length === 1 ? '' : 's') + ' match a ' + w + ' cm waist on the label\u2019s own chart.'
-          : 'No label publishes a size for a ' + w + ' cm waist.') + '</p>';
+        var head = '';
+        if (headTpl) {
+          head = JSON.parse(headTpl.textContent)
+            .replace(/\d+\s*pairs?/, hits.length + (hits.length === 1 ? ' pair' : ' pairs'))
+            .replace(/an? \d+ cm/, article(w) + ' ' + w + ' cm');
+        } else {
+          head = hits.length + ' pair' + (hits.length === 1 ? '' : 's') + ' match ' + article(w) + ' ' + w +
+            ' cm waist on the label\u2019s own chart.';
+        }
+        var html = '<p class="small" style="margin-bottom:10px">' + head + '</p>';
         hits.slice(0, 24).forEach(function (h) {
           var it = h.it, m = h.m;
+          var line = 'On ' + it[2] + (/s$/.test(it[2]) ? ' chart, size ' : '\u2019s chart, size ') + m.size + ' is waist ' + m.published +
+            (m.unit === 'in' ? ' in (' + m.cm + ' cm)' : ' cm') + '.';
           html += '<a class="fit-row" href="p/' + it[0] + '.html">' +
             (it[4] ? '<img src="' + esc(it[4]) + '" alt="" loading="lazy">' : '<span></span>') +
             '<span class="fit-name"><span class="eyebrow">' + esc(it[2]) + '</span>' +
             '<span class="small" style="display:block;margin-top:3px">' + esc(it[1]) + '</span>' +
-            '<span class="small muted" style="display:block;margin-top:2px">' + esc(it[2]) + ' publishes waist ' +
-            m.published + (m.unit === 'in' ? ' in (' + m.cm + ' cm)' : ' cm') + ' for this size</span></span>' +
+            '<span class="small muted" style="display:block;margin-top:2px">' + esc(line) + '</span></span>' +
             '<span class="fit-size">' + esc(m.size) + '</span></a>';
         });
-        html += '<div class="fit-labels">' + labels.map(function (l) {
-          return '<p class="small"><strong>' + esc(l.label) + '</strong> ' + (l.has
-            ? 'publishes a waist chart covering ' + l.lo + '\u2013' + l.hi + ' cm.'
-            : 'publishes no measurements for its pants, so there is no size to give you here.') + '</p>';
-        }).join('') + '</div>';
+        if (labelsTpl) html += '<div class="fit-labels">' + labelsTpl.innerHTML + '</div>';
         box.innerHTML = html;
         box.hidden = false;
-        document.getElementById('fit').classList.add('fit-done');
       }
       input.addEventListener('input', run);
-      var pre = q.get('w');
+      var pre = new URLSearchParams(location.search).get('w');
       if (pre) { input.value = pre; run(); }
     }
 
