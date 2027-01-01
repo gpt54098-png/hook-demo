@@ -107,8 +107,9 @@
         return n[Math.floor(n.length / 2)] < 60 ? 'in' : 'cm';
       }
       function match(it, w) {
-        var sizes = it[5], vals = it[6], u = unit(vals), best = null, bd = Infinity;
+        var sizes = it[5], vals = it[6], skip = it[7] || [], u = unit(vals), best = null, bd = Infinity;
         for (var i = 0; i < sizes.length; i++) {
+          if (skip.indexOf(sizes[i]) >= 0) continue;
           var p = Number(vals[i]);
           if (!isFinite(p)) continue;
           var cm = u === 'in' ? p * 2.54 : p, d = Math.abs(cm - w);
