@@ -11,6 +11,7 @@
   function bag() { return read(BAG, []); }
   function units() { return bag().reduce(function (n, l) { return n + l.qty; }, 0); }
   function shipFor(sub) { return sub >= FREE ? 0 : SHIP; }
+  function pic(u) { return /^https?:/.test(u) ? u : '../' + u; }
 
   function dates(min, max) {
     var d = new Date();
@@ -222,7 +223,7 @@
         html += '<div class="parcel"><div class="top"><span class="eyebrow">' + esc(b) + '</span>' +
           '<span class="status neutral">Ships on its own</span></div>';
         lines.filter(function (l) { return l.brand === b; }).forEach(function (l) {
-          html += '<div class="item">' + (l.img ? '<img src="../' + esc(l.img) + '" alt="">' : '') +
+          html += '<div class="item">' + (l.img ? '<img src="' + esc(pic(l.img)) + '" alt="">' : '') +
             '<div><div class="small">' + esc(l.title) + '</div>' +
             '<div class="small muted" style="margin-top:4px">Size ' + esc(l.size) + ' \u00b7 ' + l.qty + ' item</div>' +
             '<div class="small" style="margin-top:6px">' + money(l.price * l.qty) + '</div>' +
@@ -278,7 +279,7 @@
         html += '<div class="parcel"><div class="top"><span class="eyebrow">' + esc(b) + '</span>' +
           '<span class="status neutral">Ships on its own</span></div>';
         lines.filter(function (l) { return l.brand === b; }).forEach(function (l) {
-          html += '<div class="item">' + (l.img ? '<img src="../' + esc(l.img) + '" alt="">' : '') +
+          html += '<div class="item">' + (l.img ? '<img src="' + esc(pic(l.img)) + '" alt="">' : '') +
             '<div><div class="small">' + esc(l.title) + '</div>' +
             '<div class="small muted" style="margin-top:4px">Size ' + esc(l.size) + ' \u00b7 ' + l.qty + ' item</div>' +
             '<div class="small" style="margin-top:6px">' + money(l.price * l.qty) + '</div>' +
@@ -339,7 +340,7 @@
         html += '<div class="parcel"><div class="top"><span class="eyebrow">' + esc(b) + '</span>' +
           '<span class="status neutral">Ships on its own</span></div>';
         o.items.filter(function (l) { return l.brand === b; }).forEach(function (l) {
-          html += '<div class="item">' + (l.img ? '<img src="../' + esc(l.img) + '" alt="">' : '') +
+          html += '<div class="item">' + (l.img ? '<img src="' + esc(pic(l.img)) + '" alt="">' : '') +
             '<div><div class="small">' + esc(l.title) + '</div>' +
             '<div class="small muted" style="margin-top:4px">Size ' + esc(l.size) + ' \u00b7 ' + l.qty + ' item</div>' +
             '<div class="small" style="margin-top:6px">' + money(l.price * l.qty) + '</div>' +
