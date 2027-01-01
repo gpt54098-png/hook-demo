@@ -126,7 +126,6 @@
       else { return; }
       state.page = 1;
       render();
-  bagcount();
     });
     document.addEventListener('click', function (e) {
       var t = e.target.closest('[data-page]');
@@ -394,4 +393,5 @@
   }
 
   nav();
+  bagcount();
 })();
