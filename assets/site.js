@@ -1,6 +1,18 @@
 (function () {
   'use strict';
   var BAG = 'hook_bag_v1', ORD = 'hook_orders_v1';
+
+  // the bag count rides in the header, in gold
+  function bagcount() {
+    var n = bag().reduce(function (s, l) { return s + (l.qty || 1); }, 0);
+    document.querySelectorAll('.bar-right a').forEach(function (a) {
+      var b = a.querySelector('.bagcount');
+      if (!n) { if (b) b.remove(); return; }
+      if (!b) { b = document.createElement('b'); b.className = 'bagcount'; a.appendChild(b); }
+      b.textContent = n;
+    });
+  }
+
   var SHIP = 45, FREE = 1500;
 
   function read(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
@@ -54,16 +66,6 @@
       for (var j = 0; j < sc.length; j++) sc[j].classList.toggle('on', (sc[j].dataset.shape || '') === state.shape);
     }
 
-    // the bag count rides in the header, in gold
-  function bagcount() {
-    var n = bag().reduce(function (s, l) { return s + (l.qty || 1); }, 0);
-    document.querySelectorAll('.bar-right a').forEach(function (a) {
-      var b = a.querySelector('.bagcount');
-      if (!n) { if (b) b.remove(); return; }
-      if (!b) { b = document.createElement('b'); b.className = 'bagcount'; a.appendChild(b); }
-      b.textContent = n;
-    });
-  }
 
   function render(push) {
       var v = shown();
