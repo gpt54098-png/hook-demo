@@ -195,7 +195,7 @@
       save(BAG, lines.slice(0, 20));
       nav();
       var go = e.submitter ? e.submitter.value : 'bag';
-      location.href = '../../' + (go === 'checkout' ? 'checkout/' : 'bag/');
+      location.href = '../' + (go === 'checkout' ? 'checkout/' : 'bag/');
     });
   }
 

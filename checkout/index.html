@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout — HOOK</title>
+<meta name="description" content="Simulated checkout.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="sim">SIMULATED DEMO — the products, prices and delivery windows are the shop’s real ones. The bag, checkout and order are simulated: nothing is ordered and no money moves.</div>
+<header class="bar"><a href="../"><img src="../hook-mark.png" alt="HOOK" width="32" height="32"></a><nav><a href="../">Shop</a><a href="../bag/" data-bag>Bag</a><a href="../contact/">Contact</a></nav></header>
+<div class="trust"><span>Delivered to every governorate</span><span>Cash on delivery</span><span>Returns agreed label by label, written on each pair</span></div>
+<main class="wrap pad">
+<div class="eyebrow">Checkout</div>
+<h1 style="margin-top:10px;font-size:26px" id="coh">One payment.</h1>
+<div id="colines"></div>
+<div class="totals" id="cototals"></div>
+<form id="coform">
+<div class="opt-label">Name</div><input name="name" required class="size" style="width:100%;text-align:left;padding:13px 12px">
+<div class="opt-label">Phone</div><input name="phone" required inputmode="tel" class="size" style="width:100%;text-align:left;padding:13px 12px">
+<div class="opt-label">Governorate</div><select name="governorate" required class="size" style="width:100%;text-align:left;padding:12px"><option value="" disabled selected>Pick a governorate</option></select>
+<div class="opt-label">Address</div><input name="address" required class="size" style="width:100%;text-align:left;padding:13px 12px" placeholder="Street, building, floor, landmark">
+<button class="btn" type="submit" id="cobtn">Place the simulated order</button>
+</form>
+<p class="note"><strong>This is a simulated checkout.</strong> Nothing is sent to a label, no card is asked for and no money moves. On the real shop you would pay the courier in cash at the door.</p>
+</main>
+<footer>HOOK APPAREL &amp; CO. · CAIRO · <a href="../returns/">Returns</a> · <a href="../contact/">Contact</a><div class="fnote">Static demo of the HOOK shop · checkout simulated · no orders are taken</div></footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
