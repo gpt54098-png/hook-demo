@@ -93,6 +93,50 @@
     var cards = [].slice.call(grid.children);
     var state = { brand: '', shape: '', g: '', page: 1 };
     var PAGE = 24;
+    // search: the catalogue is fetched on the first keystroke, never on load
+    var HOME = grid.innerHTML, PGEL = document.getElementById('pager'),
+        PIEL = document.getElementById('pagerinfo'),
+        PGHOME = PGEL ? PGEL.innerHTML : '', PIHOME = PIEL ? PIEL.textContent : '';
+    var FIND = document.getElementById('find'), FC = document.getElementById('find-count');
+    var ftimer = null;
+
+    function fclear() {
+      grid.innerHTML = HOME;
+      if (PGEL) PGEL.innerHTML = PGHOME;
+      if (PIEL) PIEL.textContent = PIHOME;
+      if (FC) { FC.hidden = true; FC.textContent = ''; }
+      var t = document.querySelector('.browse-total');
+      if (t) t.style.display = '';
+    }
+    function ffind() {
+      var raw = (FIND.value || '').trim();
+      var toks = raw.toLowerCase().split(/\s+/).filter(Boolean);
+      if (!toks.length) { fclear(); return; }
+      ensureCat().then(function (cat) {
+        var v = cat.filter(function (it) {
+          var hay = String(it.t + ' ' + it.b + ' ' + (it.st || '') + ' ' + (it.h || '').replace(/-/g, ' ')).toLowerCase();
+          for (var i = 0; i < toks.length; i++) { if (hay.indexOf(toks[i]) < 0) return false; }
+          return true;
+        });
+        grid.innerHTML = v.map(cardHTML).join('');
+        if (PGEL) PGEL.innerHTML = '';
+        if (PIEL) PIEL.textContent = '';
+        var t = document.querySelector('.browse-total');
+        if (t) t.style.display = 'none';
+        if (FC) {
+          FC.hidden = false;
+          FC.textContent = v.length
+            ? v.length + (v.length === 1 ? ' pair' : ' pairs') + ' \u00b7 from ' +
+              new Set(v.map(function (x) { return x.b; })).size +
+              (new Set(v.map(function (x) { return x.b; })).size === 1 ? ' label' : ' labels')
+            : 'Nothing matches \u201c' + raw + '\u201d. Try a label, a shape or a colour.';
+        }
+      });
+    }
+    if (FIND) {
+      FIND.addEventListener('input', function () { clearTimeout(ftimer); ftimer = setTimeout(ffind, 120); });
+      FIND.addEventListener('keydown', function (e) { if (e.key === 'Escape') { FIND.value = ''; fclear(); } });
+    }
     var q = new URLSearchParams(location.search);
     state.brand = q.get('brand') || '';
     state.shape = q.get('shape') || '';
