@@ -49,8 +49,9 @@
       var fs = document.getElementById('browse-result');
       if (fs) {
         fs.hidden = false;
-        fs.textContent = v.length + ' pairs \u00b7 from ' +
-          new Set(v.map(function (x) { return x.b; })).size + ' labels';
+        var nl = new Set(v.map(function (x) { return x.b; })).size;
+        fs.textContent = v.length + (v.length === 1 ? ' pair' : ' pairs') + ' \u00b7 from ' +
+          nl + (nl === 1 ? ' label' : ' labels');
       }
       var total = document.querySelector('.browse-total');
       if (total) total.style.display = 'none';
@@ -105,10 +106,16 @@
     }
 
     function paintChips() {
-      var bc = document.querySelectorAll('#brandchips .chip');
-      for (var i = 0; i < bc.length; i++) bc[i].classList.toggle('on', (bc[i].dataset.brand || '') === state.brand);
-      var sc = document.querySelectorAll('#shapechips .chip');
-      for (var j = 0; j < sc.length; j++) sc[j].classList.toggle('on', (sc[j].dataset.shape || '') === state.shape);
+      var tiles = document.querySelectorAll('[data-f]');
+      for (var i = 0; i < tiles.length; i++) {
+        var t = tiles[i], kv = (t.getAttribute('data-f') || '').split('|'), on = false;
+        if (kv[0] === 'all') on = !state.brand && !state.shape && !state.g;
+        else if (kv[0] === 'brand') on = !!state.brand && nz(dv(kv[1])) === nz(state.brand);
+        else if (kv[0] === 'shape') on = !!state.shape &&
+          state.shape === (t.getAttribute('data-ns') ? 'not-stated-by-the-label' : kv[1]);
+        else if (kv[0] === 'g') on = !!state.g && state.g === kv[1];
+        t.classList.toggle('on', on);
+      }
     }
 
 
@@ -453,6 +460,26 @@
 
   bagcount();
   try { nav(); } catch (e) {}
+  var allf = document.querySelector('.allf');
+  var bsec = document.getElementById('browse');
+  function drawer(open) {
+    if (!bsec || !allf) return;
+    bsec.classList.toggle('open', open);
+    allf.setAttribute('aria-expanded', open ? 'true' : 'false');
+    allf.classList.toggle('on', open);
+    var p = allf.querySelector('.plus');
+    if (p) p.textContent = open ? '\u2212' : '+';
+  }
+  if (allf) allf.addEventListener('click', function () {
+    drawer(!bsec.classList.contains('open'));
+  });
+  var fl = document.querySelector('.fitline');
+  if (fl) fl.addEventListener('click', function (e) {
+    e.preventDefault();
+    drawer(true);
+    var f = document.getElementById('fit');
+    if (f) setTimeout(function () { f.scrollIntoView({ block: 'start' }); }, 40);
+  });
   if (location.hash) {
     var target = location.hash;
     setTimeout(function () {
