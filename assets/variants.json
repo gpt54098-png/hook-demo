@@ -1,0 +1,2174 @@
+{
+ "note": "Colour families for the variant work. Nothing merged: each member keeps its own slug, price, image and sizes.",
+ "source": "catalogue.json",
+ "families": [
+  {
+   "key": "Azadoura | Balloon darted pants",
+   "label": "Azadoura",
+   "name": "Balloon darted pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "balloon-darted-pants-black",
+     "title": "Balloon darted pants, black - Azadoura",
+     "colour": "black",
+     "price": "1,039 EGP",
+     "image": "cut/t/balloon-darted-pants-black.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "balloon-darted-pants-dark-olive",
+     "title": "Balloon darted pants, dark olive - Azadoura",
+     "colour": "dark olive",
+     "price": "1,039 EGP",
+     "image": "cut/t/balloon-darted-pants-dark-olive.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "balloon-darted-pants-navy-blue",
+     "title": "Balloon darted pants, navy blue - Azadoura",
+     "colour": "navy blue",
+     "price": "1,039 EGP",
+     "image": "cut/t/balloon-darted-pants-navy-blue.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "balloon-darted-pants-off-white",
+     "title": "Balloon darted pants, off white - Azadoura",
+     "colour": "off white",
+     "price": "1,039 EGP",
+     "image": "cut/t/balloon-darted-pants-off-white.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Buckle waist sarouel pants",
+   "label": "Azadoura",
+   "name": "Buckle waist sarouel pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "buckle-waist-sarouel-pants-beige",
+     "title": "Buckle waist sarouel pants, beige - Azadoura",
+     "colour": "beige",
+     "price": "1,039 EGP",
+     "image": "cut/t/buckle-waist-sarouel-pants-beige.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "buckle-waist-sarouel-pants-black",
+     "title": "Buckle waist sarouel pants, black - Azadoura",
+     "colour": "black",
+     "price": "1,039 EGP",
+     "image": "cut/t/buckle-waist-sarouel-pants-black.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "buckle-waist-sarouel-pants-dark-olive",
+     "title": "Buckle waist sarouel pants, dark olive - Azadoura",
+     "colour": "dark olive",
+     "price": "1,039 EGP",
+     "image": "cut/t/buckle-waist-sarouel-pants-dark-olive.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Denim cargo parachute pants",
+   "label": "Azadoura",
+   "name": "Denim cargo parachute pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "denim-cargo-parachute-pants-army-green",
+     "title": "Denim cargo parachute pants, army green - Azadoura",
+     "colour": "army green",
+     "price": "1,299 EGP",
+     "image": "cut/t/denim-cargo-parachute-pants-army-green.webp",
+     "sizes": [
+      "XL"
+     ]
+    },
+    {
+     "slug": "denim-cargo-parachute-pants-black",
+     "title": "Denim cargo parachute pants, black - Azadoura",
+     "colour": "black",
+     "price": "1,299 EGP",
+     "image": "cut/t/denim-cargo-parachute-pants-black.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Double waistband wide leg pants",
+   "label": "Azadoura",
+   "name": "Double waistband wide leg pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "double-waistband-wide-leg-pants-beige",
+     "title": "Double waistband wide leg pants, beige - Azadoura",
+     "colour": "beige",
+     "price": "649 EGP",
+     "image": "cut/t/double-waistband-wide-leg-pants-beige.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "double-waistband-wide-leg-pants-black",
+     "title": "Double waistband wide leg pants, black - Azadoura",
+     "colour": "black",
+     "price": "909 EGP",
+     "image": "cut/t/double-waistband-wide-leg-pants-black.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "double-waistband-wide-leg-pants-brown",
+     "title": "Double waistband wide leg pants, brown - Azadoura",
+     "colour": "brown",
+     "price": "909 EGP",
+     "image": "cut/t/double-waistband-wide-leg-pants-brown.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "double-waistband-wide-leg-pants-dark-olive",
+     "title": "Double waistband wide leg pants, dark olive - Azadoura",
+     "colour": "dark olive",
+     "price": "909 EGP",
+     "image": "cut/t/double-waistband-wide-leg-pants-dark-olive.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "double-waistband-wide-leg-pants-grey",
+     "title": "Double waistband wide leg pants, grey - Azadoura",
+     "colour": "grey",
+     "price": "649 EGP",
+     "image": "cut/t/double-waistband-wide-leg-pants-grey.webp",
+     "sizes": [
+      "S",
+      "XL"
+     ]
+    },
+    {
+     "slug": "double-waistband-wide-leg-pants-light-grey",
+     "title": "Double waistband wide leg pants, light grey - Azadoura",
+     "colour": "light grey",
+     "price": "909 EGP",
+     "image": "cut/t/double-waistband-wide-leg-pants-light-grey.webp",
+     "sizes": [
+      "S",
+      "M",
+      "XL"
+     ]
+    },
+    {
+     "slug": "double-waistband-wide-leg-pants-navy-blue",
+     "title": "Double waistband wide leg pants, navy blue - Azadoura",
+     "colour": "navy blue",
+     "price": "649 EGP",
+     "image": "cut/t/double-waistband-wide-leg-pants-navy-blue.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Draped pleat wide leg pants",
+   "label": "Azadoura",
+   "name": "Draped pleat wide leg pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "draped-pleat-wide-leg-pants-black",
+     "title": "Draped pleat wide leg pants, black - Azadoura",
+     "colour": "black",
+     "price": "779 EGP",
+     "image": "cut/t/draped-pleat-wide-leg-pants-black.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "draped-pleat-wide-leg-pants-dark-olive",
+     "title": "Draped pleat wide leg pants, dark olive - Azadoura",
+     "colour": "dark olive",
+     "price": "779 EGP",
+     "image": "cut/t/draped-pleat-wide-leg-pants-dark-olive.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "draped-pleat-wide-leg-pants-deep-maroon",
+     "title": "Draped pleat wide leg pants, deep maroon - Azadoura",
+     "colour": "deep maroon",
+     "price": "779 EGP",
+     "image": "cut/t/draped-pleat-wide-leg-pants-deep-maroon.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "draped-pleat-wide-leg-pants-navy-blue",
+     "title": "Draped pleat wide leg pants, navy blue - Azadoura",
+     "colour": "navy blue",
+     "price": "779 EGP",
+     "image": "cut/t/draped-pleat-wide-leg-pants-navy-blue.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "draped-pleat-wide-leg-pants-off-white",
+     "title": "Draped pleat wide leg pants, off white - Azadoura",
+     "colour": "off white",
+     "price": "779 EGP",
+     "image": "cut/t/draped-pleat-wide-leg-pants-off-white.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | High waist pants",
+   "label": "Azadoura",
+   "name": "High waist pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "high-waist-pants-babyblue",
+     "title": "High waist pants, babyblue - Azadoura",
+     "colour": "babyblue",
+     "price": "389 EGP",
+     "image": "cut/t/high-waist-pants-babyblue.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "high-waist-pants-grey",
+     "title": "High waist pants, grey - Azadoura",
+     "colour": "grey",
+     "price": "389 EGP",
+     "image": "cut/t/high-waist-pants-grey.webp",
+     "sizes": [
+      "S"
+     ]
+    },
+    {
+     "slug": "high-waist-pants-pink",
+     "title": "High waist pants, pink - Azadoura",
+     "colour": "pink",
+     "price": "389 EGP",
+     "image": "cut/t/high-waist-pants-pink.webp",
+     "sizes": [
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Beige chino pants",
+   "label": "DeBacker's",
+   "name": "Beige chino pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "beige-chino-pants",
+     "title": "Beige chino pants - DeBacker's",
+     "colour": "",
+     "price": "1,684 EGP",
+     "image": "cut/t/beige-chino-pants.webp",
+     "sizes": [
+      "30",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "beige-chino-pants-262003",
+     "title": "Beige chino pants - DeBacker's",
+     "colour": "",
+     "price": "1,944 EGP",
+     "image": "cut/t/beige-chino-pants-262003.webp",
+     "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Beige smart casual pants",
+   "label": "DeBacker's",
+   "name": "Beige smart casual pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "beige-smart-casual-pants",
+     "title": "Beige smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "1,684 EGP",
+     "image": "cut/t/beige-smart-casual-pants.webp",
+     "sizes": [
+      "46"
+     ]
+    },
+    {
+     "slug": "beige-smart-casual-pants-100307",
+     "title": "Beige smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "1,684 EGP",
+     "image": "cut/t/beige-smart-casual-pants-100307.webp",
+     "sizes": [
+      "42",
+      "44",
+      "46"
+     ]
+    },
+    {
+     "slug": "beige-smart-casual-pants-261604",
+     "title": "Beige smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "2,464 EGP",
+     "image": "cut/t/beige-smart-casual-pants-261604.webp",
+     "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Black classic pant",
+   "label": "DeBacker's",
+   "name": "Black classic pant",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "black-classic-pant",
+     "title": "Black classic pant - DeBacker's",
+     "colour": "",
+     "price": "1,814 EGP",
+     "image": "cut/t/black-classic-pant.webp",
+     "sizes": [
+      "40"
+     ]
+    },
+    {
+     "slug": "black-classic-pant-100203",
+     "title": "Black classic pant - DeBacker's",
+     "colour": "",
+     "price": "1,944 EGP",
+     "image": "cut/t/black-classic-pant-100203.webp",
+     "sizes": [
+      "40",
+      "44"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Black classic pants",
+   "label": "DeBacker's",
+   "name": "Black classic pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "black-classic-pants",
+     "title": "Black classic pants - DeBacker's",
+     "colour": "",
+     "price": "1,554 EGP",
+     "image": "cut/t/black-classic-pants.webp",
+     "sizes": [
+      "40",
+      "54"
+     ]
+    },
+    {
+     "slug": "black-classic-pants-200203",
+     "title": "Black classic pants - DeBacker's",
+     "colour": "",
+     "price": "1,944 EGP",
+     "image": "cut/t/black-classic-pants-200203.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Black gabardine chino pants",
+   "label": "DeBacker's",
+   "name": "Black gabardine chino pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "black-gabardine-chino-pants",
+     "title": "Black gabardine chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/black-gabardine-chino-pants.webp",
+     "sizes": [
+      "32",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "black-gabardine-chino-pants-261007",
+     "title": "Black gabardine chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,205 EGP",
+     "image": "cut/t/black-gabardine-chino-pants-261007.webp",
+     "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "black-gabardine-chino-pants-261106",
+     "title": "Black gabardine chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/black-gabardine-chino-pants-261106.webp",
+     "sizes": [
+      "32",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Black gabardine pants",
+   "label": "DeBacker's",
+   "name": "Black gabardine pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "black-gabardine-pants",
+     "title": "Black gabardine pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/black-gabardine-pants.webp",
+     "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "black-gabardine-pants-260701",
+     "title": "Black gabardine pants - DeBacker's",
+     "colour": "",
+     "price": "2,464 EGP",
+     "image": "cut/t/black-gabardine-pants-260701.webp",
+     "sizes": [
+      "30",
+      "32",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Black smart casual pants",
+   "label": "DeBacker's",
+   "name": "Black smart casual pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "black-smart-casual-pants",
+     "title": "Black smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "1,684 EGP",
+     "image": "cut/t/black-smart-casual-pants.webp",
+     "sizes": [
+      "42",
+      "46"
+     ]
+    },
+    {
+     "slug": "black-smart-casual-pants-260303",
+     "title": "Black smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "2,984 EGP",
+     "image": "cut/t/black-smart-casual-pants-260303.webp",
+     "sizes": [
+      "46",
+      "50"
+     ]
+    },
+    {
+     "slug": "black-smart-casual-pants-261601",
+     "title": "Black smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "2,464 EGP",
+     "image": "cut/t/black-smart-casual-pants-261601.webp",
+     "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Casual pants",
+   "label": "DeBacker's",
+   "name": "Casual pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "casual-pants",
+     "title": "Casual pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/casual-pants.webp",
+     "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "casual-pants-262401",
+     "title": "Casual pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/casual-pants-262401.webp",
+     "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "casual-pants-262402",
+     "title": "Casual pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/casual-pants-262402.webp",
+     "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "casual-pants-262404",
+     "title": "Casual pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/casual-pants-262404.webp",
+     "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Coffee gabardine chino pants",
+   "label": "DeBacker's",
+   "name": "Coffee gabardine chino pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "coffee-gabardine-chino-pants",
+     "title": "Coffee gabardine chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/coffee-gabardine-chino-pants.webp",
+     "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "coffee-gabardine-chino-pants-260704",
+     "title": "Coffee gabardine chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,464 EGP",
+     "image": "cut/t/coffee-gabardine-chino-pants-260704.webp",
+     "sizes": [
+      "30",
+      "34",
+      "36",
+      "38",
+      "40",
+      "44"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Dark brown gabardine chino pants",
+   "label": "DeBacker's",
+   "name": "Dark brown gabardine chino pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "dark-brown-gabardine-chino-pants",
+     "title": "Dark brown gabardine chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/dark-brown-gabardine-chino-pants.webp",
+     "sizes": [
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "dark-brown-gabardine-chino-pants-261005",
+     "title": "Dark brown gabardine chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,205 EGP",
+     "image": "cut/t/dark-brown-gabardine-chino-pants-261005.webp",
+     "sizes": [
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Dark indigo washed jeans",
+   "label": "DeBacker's",
+   "name": "Dark indigo washed jeans",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "dark-indigo-washed-jeans",
+     "title": "Dark indigo washed jeans - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/dark-indigo-washed-jeans.webp",
+     "sizes": [
+      "36",
+      "42"
+     ]
+    },
+    {
+     "slug": "dark-indigo-washed-jeans-261502",
+     "title": "Dark indigo washed jeans - DeBacker's",
+     "colour": "",
+     "price": "2,334 EGP",
+     "image": "cut/t/dark-indigo-washed-jeans-261502.webp",
+     "sizes": [
+      "30",
+      "36",
+      "38",
+      "40"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Gray smart casual pants",
+   "label": "DeBacker's",
+   "name": "Gray smart casual pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "gray-smart-casual-pants",
+     "title": "Gray smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "1,684 EGP",
+     "image": "cut/t/gray-smart-casual-pants.webp",
+     "sizes": [
+      "42",
+      "46"
+     ]
+    },
+    {
+     "slug": "gray-smart-casual-pants-100103",
+     "title": "Gray smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "1,814 EGP",
+     "image": "cut/t/gray-smart-casual-pants-100103.webp",
+     "sizes": [
+      "44",
+      "46",
+      "50"
+     ]
+    },
+    {
+     "slug": "gray-smart-casual-pants-100302",
+     "title": "Gray smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "2,405 EGP",
+     "image": "cut/t/gray-smart-casual-pants-100302.webp",
+     "sizes": [
+      "42"
+     ]
+    },
+    {
+     "slug": "gray-smart-casual-pants-100308",
+     "title": "Gray smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "2,405 EGP",
+     "image": "cut/t/gray-smart-casual-pants-100308.webp",
+     "sizes": [
+      "40",
+      "42",
+      "44",
+      "50"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Leather barrel pants",
+   "label": "Azadoura",
+   "name": "Leather barrel pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "leather-barrel-pants-black",
+     "title": "Leather barrel pants, black - Azadoura",
+     "colour": "black",
+     "price": "1,299 EGP",
+     "image": "cut/t/leather-barrel-pants-black.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "leather-barrel-pants-camel",
+     "title": "Leather barrel pants, camel - Azadoura",
+     "colour": "camel",
+     "price": "1,299 EGP",
+     "image": "cut/t/leather-barrel-pants-camel.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "leather-barrel-pants-olive",
+     "title": "Leather barrel pants, olive - Azadoura",
+     "colour": "olive",
+     "price": "1,299 EGP",
+     "image": "cut/t/leather-barrel-pants-olive.webp",
+     "sizes": [
+      "S",
+      "M",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Light beige basic chino pants",
+   "label": "DeBacker's",
+   "name": "Light beige basic chino pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "light-beige-basic-chino-pants",
+     "title": "Light beige basic chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/light-beige-basic-chino-pants.webp",
+     "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "light-beige-basic-chino-pants-262111",
+     "title": "Light beige basic chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/light-beige-basic-chino-pants-262111.webp",
+     "sizes": [
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Light gray basic chino pants",
+   "label": "DeBacker's",
+   "name": "Light gray basic chino pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "light-gray-basic-chino-pants",
+     "title": "Light gray basic chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/light-gray-basic-chino-pants.webp",
+     "sizes": [
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "light-gray-basic-chino-pants-262114",
+     "title": "Light gray basic chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/light-gray-basic-chino-pants-262114.webp",
+     "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Light gray classic pant",
+   "label": "DeBacker's",
+   "name": "Light gray classic pant",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "light-gray-classic-pant",
+     "title": "Light gray classic pant - DeBacker's",
+     "colour": "",
+     "price": "1,814 EGP",
+     "image": "cut/t/light-gray-classic-pant.webp",
+     "sizes": [
+      "40",
+      "42",
+      "46"
+     ]
+    },
+    {
+     "slug": "light-gray-classic-pant-100201",
+     "title": "Light gray classic pant - DeBacker's",
+     "colour": "",
+     "price": "1,944 EGP",
+     "image": "cut/t/light-gray-classic-pant-100201.webp",
+     "sizes": [
+      "40",
+      "44"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Light gray smart casual pants",
+   "label": "DeBacker's",
+   "name": "Light gray smart casual pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "light-gray-smart-casual-pants",
+     "title": "Light gray smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "1,684 EGP",
+     "image": "cut/t/light-gray-smart-casual-pants.webp",
+     "sizes": [
+      "46",
+      "48"
+     ]
+    },
+    {
+     "slug": "light-gray-smart-casual-pants-100304",
+     "title": "Light gray smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "1,684 EGP",
+     "image": "cut/t/light-gray-smart-casual-pants-100304.webp",
+     "sizes": [
+      "40",
+      "44",
+      "46"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Light grey gabardine chino pants",
+   "label": "DeBacker's",
+   "name": "Light grey gabardine chino pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "light-grey-gabardine-chino-pants",
+     "title": "Light grey gabardine chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/light-grey-gabardine-chino-pants.webp",
+     "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "light-grey-gabardine-chino-pants-261202",
+     "title": "Light grey gabardine chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/light-grey-gabardine-chino-pants-261202.webp",
+     "sizes": [
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Light grey smart casual pants",
+   "label": "DeBacker's",
+   "name": "Light grey smart casual pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "light-grey-smart-casual-pants",
+     "title": "Light grey smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "2,464 EGP",
+     "image": "cut/t/light-grey-smart-casual-pants.webp",
+     "sizes": [
+      "32",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "light-grey-smart-casual-pants-260302",
+     "title": "Light grey smart casual pants - DeBacker's",
+     "colour": "",
+     "price": "2,984 EGP",
+     "image": "cut/t/light-grey-smart-casual-pants-260302.webp",
+     "sizes": [
+      "44",
+      "46",
+      "48"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Torinese | Men's straight leg denim jeans",
+   "label": "Torinese",
+   "name": "Men's straight leg denim jeans",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "men-s-straight-leg-denim-jeans-dark-indigo",
+     "title": "Men's straight leg denim jeans, dark indigo - Torinese",
+     "colour": "dark indigo",
+     "price": "1,521 EGP",
+     "image": "cut/t/men-s-straight-leg-denim-jeans-dark-indigo.webp",
+     "sizes": [
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "36",
+      "38",
+      "40"
+     ]
+    },
+    {
+     "slug": "men-s-straight-leg-denim-jeans-vintage-indigo-wash",
+     "title": "Men's straight leg denim jeans, vintage indigo wash - Torinese",
+     "colour": "vintage indigo wash",
+     "price": "1,495 EGP",
+     "image": "cut/t/men-s-straight-leg-denim-jeans-vintage-indigo-wash.webp",
+     "sizes": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40"
+     ]
+    },
+    {
+     "slug": "men-s-straight-leg-denim-jeans-washed-charcoal",
+     "title": "Men's straight leg denim jeans, washed charcoal - Torinese",
+     "colour": "washed charcoal",
+     "price": "1,495 EGP",
+     "image": "cut/t/men-s-straight-leg-denim-jeans-washed-charcoal.webp",
+     "sizes": [
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "36",
+      "38",
+      "40"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Navy casual chino pants",
+   "label": "DeBacker's",
+   "name": "Navy casual chino pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "navy-casual-chino-pants",
+     "title": "Navy casual chino pants - DeBacker's",
+     "colour": "",
+     "price": "1,944 EGP",
+     "image": "cut/t/navy-casual-chino-pants.webp",
+     "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "navy-casual-chino-pants-270203",
+     "title": "Navy casual chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/navy-casual-chino-pants-270203.webp",
+     "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Navy classic pants",
+   "label": "DeBacker's",
+   "name": "Navy classic pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "navy-classic-pants",
+     "title": "Navy classic pants - DeBacker's",
+     "colour": "",
+     "price": "1,554 EGP",
+     "image": "cut/t/navy-classic-pants.webp",
+     "sizes": [
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "navy-classic-pants-200202",
+     "title": "Navy classic pants - DeBacker's",
+     "colour": "",
+     "price": "1,944 EGP",
+     "image": "cut/t/navy-classic-pants-200202.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Navy gabardine chino pants",
+   "label": "DeBacker's",
+   "name": "Navy gabardine chino pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "navy-gabardine-chino-pants",
+     "title": "Navy gabardine chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/navy-gabardine-chino-pants.webp",
+     "sizes": [
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "navy-gabardine-chino-pants-261006",
+     "title": "Navy gabardine chino pants - DeBacker's",
+     "colour": "",
+     "price": "2,205 EGP",
+     "image": "cut/t/navy-gabardine-chino-pants-261006.webp",
+     "sizes": [
+      "38",
+      "40"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Navy gabardine pants",
+   "label": "DeBacker's",
+   "name": "Navy gabardine pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "navy-gabardine-pants",
+     "title": "Navy gabardine pants - DeBacker's",
+     "colour": "",
+     "price": "1,235 EGP",
+     "image": "cut/t/navy-gabardine-pants.webp",
+     "sizes": [
+      "36"
+     ]
+    },
+    {
+     "slug": "navy-gabardine-pants-261304",
+     "title": "Navy gabardine pants - DeBacker's",
+     "colour": "",
+     "price": "2,204 EGP",
+     "image": "cut/t/navy-gabardine-pants-261304.webp",
+     "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Pants with turn down waist",
+   "label": "Azadoura",
+   "name": "Pants with turn down waist",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "pants-with-turn-down-waist-beige",
+     "title": "Pants with turn down waist, beige - Azadoura",
+     "colour": "beige",
+     "price": "649 EGP",
+     "image": "cut/t/pants-with-turn-down-waist-beige.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pants-with-turn-down-waist-black",
+     "title": "Pants with turn down waist, black - Azadoura",
+     "colour": "black",
+     "price": "779 EGP",
+     "image": "cut/t/pants-with-turn-down-waist-black.webp",
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pants-with-turn-down-waist-grey",
+     "title": "Pants with turn down waist, grey - Azadoura",
+     "colour": "grey",
+     "price": "649 EGP",
+     "image": "cut/t/pants-with-turn-down-waist-grey.webp",
+     "sizes": [
+      "S",
+      "M"
+     ]
+    },
+    {
+     "slug": "pants-with-turn-down-waist-light-grey",
+     "title": "Pants with turn down waist, light grey - Azadoura",
+     "colour": "light grey",
+     "price": "779 EGP",
+     "image": "cut/t/pants-with-turn-down-waist-light-grey.webp",
+     "sizes": [
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pants-with-turn-down-waist-navy-blue",
+     "title": "Pants with turn down waist, navy blue - Azadoura",
+     "colour": "navy blue",
+     "price": "779 EGP",
+     "image": "cut/t/pants-with-turn-down-waist-navy-blue.webp",
+     "sizes": [
+      "S",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pants-with-turn-down-waist-white",
+     "title": "Pants with turn down waist, white - Azadoura",
+     "colour": "white",
+     "price": "649 EGP",
+     "image": "cut/t/pants-with-turn-down-waist-white.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Pinstripe wide leg pants",
+   "label": "Azadoura",
+   "name": "Pinstripe wide leg pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "pinstripe-wide-leg-pants-beige",
+     "title": "Pinstripe wide leg pants, beige - Azadoura",
+     "colour": "beige",
+     "price": "1,039 EGP",
+     "image": "cut/t/pinstripe-wide-leg-pants-beige.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pinstripe-wide-leg-pants-black",
+     "title": "Pinstripe wide leg pants, black - Azadoura",
+     "colour": "black",
+     "price": "1,039 EGP",
+     "image": "cut/t/pinstripe-wide-leg-pants-black.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pinstripe-wide-leg-pants-brown",
+     "title": "Pinstripe wide leg pants, brown - Azadoura",
+     "colour": "brown",
+     "price": "1,039 EGP",
+     "image": "cut/t/pinstripe-wide-leg-pants-brown.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pinstripe-wide-leg-pants-grey",
+     "title": "Pinstripe wide leg pants, grey - Azadoura",
+     "colour": "grey",
+     "price": "1,039 EGP",
+     "image": "cut/t/pinstripe-wide-leg-pants-grey.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pinstripe-wide-leg-pants-khaki",
+     "title": "Pinstripe wide leg pants, khaki - Azadoura",
+     "colour": "khaki",
+     "price": "1,039 EGP",
+     "image": "cut/t/pinstripe-wide-leg-pants-khaki.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pinstripe-wide-leg-pants-navy-blue",
+     "title": "Pinstripe wide leg pants, navy blue - Azadoura",
+     "colour": "navy blue",
+     "price": "1,039 EGP",
+     "image": "cut/t/pinstripe-wide-leg-pants-navy-blue.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Pique coffee gabardine pant",
+   "label": "DeBacker's",
+   "name": "Pique coffee gabardine pant",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "pique-coffee-gabardine-pant",
+     "title": "Pique coffee gabardine pant - DeBacker's",
+     "colour": "",
+     "price": "1,235 EGP",
+     "image": "cut/t/pique-coffee-gabardine-pant.webp",
+     "sizes": [
+      "38",
+      "40",
+      "42"
+     ]
+    },
+    {
+     "slug": "pique-coffee-gabardine-pant-100405",
+     "title": "Pique coffee gabardine pant - DeBacker's",
+     "colour": "",
+     "price": "1,235 EGP",
+     "image": "cut/t/pique-coffee-gabardine-pant-100405.webp",
+     "sizes": [
+      "36"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Pleated wide leg pants",
+   "label": "Azadoura",
+   "name": "Pleated wide leg pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "pleated-wide-leg-pants-beige",
+     "title": "Pleated wide leg pants, beige - Azadoura",
+     "colour": "beige",
+     "price": "909 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-beige.webp",
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pleated-wide-leg-pants-black",
+     "title": "Pleated wide leg pants, black - Azadoura",
+     "colour": "black",
+     "price": "909 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-black.webp",
+     "sizes": [
+      "XXL",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pleated-wide-leg-pants-brown",
+     "title": "Pleated wide leg pants, brown - Azadoura",
+     "colour": "brown",
+     "price": "389 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-brown.webp",
+     "sizes": [
+      "S"
+     ]
+    },
+    {
+     "slug": "pleated-wide-leg-pants-burgundy",
+     "title": "Pleated wide leg pants, burgundy - Azadoura",
+     "colour": "burgundy",
+     "price": "649 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-burgundy.webp",
+     "sizes": [
+      "S",
+      "L"
+     ]
+    },
+    {
+     "slug": "pleated-wide-leg-pants-cacao",
+     "title": "Pleated wide leg pants, cacao - Azadoura",
+     "colour": "cacao",
+     "price": "909 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-cacao.webp",
+     "sizes": [
+      "XXL",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pleated-wide-leg-pants-dark-olive",
+     "title": "Pleated wide leg pants, dark olive - Azadoura",
+     "colour": "dark olive",
+     "price": "909 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-dark-olive.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pleated-wide-leg-pants-deep-maroon",
+     "title": "Pleated wide leg pants, deep maroon - Azadoura",
+     "colour": "deep maroon",
+     "price": "909 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-deep-maroon.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pleated-wide-leg-pants-grey",
+     "title": "Pleated wide leg pants, grey - Azadoura",
+     "colour": "grey",
+     "price": "649 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-grey.webp",
+     "sizes": [
+      "S",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pleated-wide-leg-pants-light-grey",
+     "title": "Pleated wide leg pants, light grey - Azadoura",
+     "colour": "light grey",
+     "price": "909 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-light-grey.webp",
+     "sizes": [
+      "S",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pleated-wide-leg-pants-navy-blue",
+     "title": "Pleated wide leg pants, navy blue - Azadoura",
+     "colour": "navy blue",
+     "price": "909 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-navy-blue.webp",
+     "sizes": [
+      "XXL",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pleated-wide-leg-pants-sage-green",
+     "title": "Pleated wide leg pants, sage green - Azadoura",
+     "colour": "sage green",
+     "price": "909 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-sage-green.webp",
+     "sizes": [
+      "M",
+      "XL"
+     ]
+    },
+    {
+     "slug": "pleated-wide-leg-pants-turquosie",
+     "title": "Pleated wide leg pants, turquosie - Azadoura",
+     "colour": "turquosie",
+     "price": "909 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-turquosie.webp",
+     "sizes": [
+      "S"
+     ]
+    },
+    {
+     "slug": "pleated-wide-leg-pants-white",
+     "title": "Pleated wide leg pants, white - Azadoura",
+     "colour": "white",
+     "price": "909 EGP",
+     "image": "cut/t/pleated-wide-leg-pants-white.webp",
+     "sizes": [
+      "XXL",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Printed ballon pants",
+   "label": "Azadoura",
+   "name": "Printed ballon pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "printed-ballon-pants",
+     "title": "Printed ballon pants - Azadoura",
+     "colour": "",
+     "price": "649 EGP",
+     "image": "cut/t/printed-ballon-pants.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L"
+     ]
+    },
+    {
+     "slug": "printed-ballon-pants--pants",
+     "title": "Printed ballon pants - Azadoura",
+     "colour": "",
+     "price": "649 EGP",
+     "image": "cut/t/printed-ballon-pants--pants.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Smart pants with belt",
+   "label": "Azadoura",
+   "name": "Smart pants with belt",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "smart-pants-with-belt-grey",
+     "title": "Smart pants with belt, grey - Azadoura",
+     "colour": "grey",
+     "price": "519 EGP",
+     "image": "cut/t/smart-pants-with-belt-grey.webp",
+     "sizes": [
+      "S"
+     ]
+    },
+    {
+     "slug": "smart-pants-with-belt-off-white",
+     "title": "Smart pants with belt, off white - Azadoura",
+     "colour": "off white",
+     "price": "519 EGP",
+     "image": "cut/t/smart-pants-with-belt-off-white.webp",
+     "sizes": [
+      "L"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Straight leg cargo pants",
+   "label": "Azadoura",
+   "name": "Straight leg cargo pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "straight-leg-cargo-pants-biege",
+     "title": "Straight leg cargo pants, biege - Azadoura",
+     "colour": "biege",
+     "price": "649 EGP",
+     "image": "cut/t/straight-leg-cargo-pants-biege.webp",
+     "sizes": [
+      "M",
+      "XL"
+     ]
+    },
+    {
+     "slug": "straight-leg-cargo-pants-grey",
+     "title": "Straight leg cargo pants, grey - Azadoura",
+     "colour": "grey",
+     "price": "649 EGP",
+     "image": "cut/t/straight-leg-cargo-pants-grey.webp",
+     "sizes": [
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Straight leg leopard pants",
+   "label": "Azadoura",
+   "name": "Straight leg leopard pants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "straight-leg-leopard-pants",
+     "title": "Straight leg leopard pants - Azadoura",
+     "colour": "",
+     "price": "779 EGP",
+     "image": "cut/t/straight-leg-leopard-pants.webp",
+     "sizes": [
+      "S"
+     ]
+    },
+    {
+     "slug": "straight-leg-leopard-pants--pants",
+     "title": "Straight leg leopard pants - Azadoura",
+     "colour": "",
+     "price": "779 EGP",
+     "image": "cut/t/straight-leg-leopard-pants--pants.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Striped super wide leg pants",
+   "label": "Azadoura",
+   "name": "Striped super wide leg pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "striped-super-wide-leg-pants-beige",
+     "title": "Striped super wide leg pants, beige - Azadoura",
+     "colour": "beige",
+     "price": "1,039 EGP",
+     "image": "cut/t/striped-super-wide-leg-pants-beige.webp",
+     "sizes": [
+      "S",
+      "M"
+     ]
+    },
+    {
+     "slug": "striped-super-wide-leg-pants-off-white",
+     "title": "Striped super wide leg pants, off white - Azadoura",
+     "colour": "off white",
+     "price": "1,039 EGP",
+     "image": "cut/t/striped-super-wide-leg-pants-off-white.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DeBacker's | Sweatpants",
+   "label": "DeBacker's",
+   "name": "Sweatpants",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "sweatpants",
+     "title": "Sweatpants - DeBacker's",
+     "colour": "",
+     "price": "1,684 EGP",
+     "image": "cut/t/sweatpants.webp",
+     "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    },
+    {
+     "slug": "sweatpants-270102",
+     "title": "Sweatpants - DeBacker's",
+     "colour": "",
+     "price": "1,684 EGP",
+     "image": "cut/t/sweatpants-270102.webp",
+     "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    },
+    {
+     "slug": "sweatpants-270103",
+     "title": "Sweatpants - DeBacker's",
+     "colour": "",
+     "price": "1,684 EGP",
+     "image": "cut/t/sweatpants-270103.webp",
+     "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    },
+    {
+     "slug": "sweatpants-270104",
+     "title": "Sweatpants - DeBacker's",
+     "colour": "",
+     "price": "1,684 EGP",
+     "image": "cut/t/sweatpants-270104.webp",
+     "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    },
+    {
+     "slug": "sweatpants-270105",
+     "title": "Sweatpants - DeBacker's",
+     "colour": "",
+     "price": "1,684 EGP",
+     "image": "cut/t/sweatpants-270105.webp",
+     "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Tailored trousers with crossover waist",
+   "label": "Azadoura",
+   "name": "Tailored trousers with crossover waist",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "tailored-trousers-with-crossover-waist-black",
+     "title": "Tailored trousers with crossover waist, black - Azadoura",
+     "colour": "black",
+     "price": "909 EGP",
+     "image": "cut/t/tailored-trousers-with-crossover-waist-black.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "tailored-trousers-with-crossover-waist-cacao",
+     "title": "Tailored trousers with crossover waist, cacao - Azadoura",
+     "colour": "cacao",
+     "price": "909 EGP",
+     "image": "cut/t/tailored-trousers-with-crossover-waist-cacao.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "tailored-trousers-with-crossover-waist-grey",
+     "title": "Tailored trousers with crossover waist, grey - Azadoura",
+     "colour": "grey",
+     "price": "909 EGP",
+     "image": "cut/t/tailored-trousers-with-crossover-waist-grey.webp",
+     "sizes": [
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "tailored-trousers-with-crossover-waist-off-white",
+     "title": "Tailored trousers with crossover waist, off white - Azadoura",
+     "colour": "off white",
+     "price": "909 EGP",
+     "image": "cut/t/tailored-trousers-with-crossover-waist-off-white.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Turn up wide leg pants with pleats",
+   "label": "Azadoura",
+   "name": "Turn up wide leg pants with pleats",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "turn-up-wide-leg-pants-with-pleats-beige",
+     "title": "Turn up wide leg pants with pleats, beige - Azadoura",
+     "colour": "beige",
+     "price": "1,299 EGP",
+     "image": "cut/t/turn-up-wide-leg-pants-with-pleats-beige.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "turn-up-wide-leg-pants-with-pleats-black",
+     "title": "Turn up wide leg pants with pleats, black - Azadoura",
+     "colour": "black",
+     "price": "1,299 EGP",
+     "image": "cut/t/turn-up-wide-leg-pants-with-pleats-black.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "turn-up-wide-leg-pants-with-pleats-grey",
+     "title": "Turn up wide leg pants with pleats, grey - Azadoura",
+     "colour": "grey",
+     "price": "1,299 EGP",
+     "image": "cut/t/turn-up-wide-leg-pants-with-pleats-grey.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "turn-up-wide-leg-pants-with-pleats-navy-blue",
+     "title": "Turn up wide leg pants with pleats, navy blue - Azadoura",
+     "colour": "navy blue",
+     "price": "1,299 EGP",
+     "image": "cut/t/turn-up-wide-leg-pants-with-pleats-navy-blue.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Catch EG | Washed baggy jeans",
+   "label": "Catch EG",
+   "name": "Washed baggy jeans",
+   "colour_variants": false,
+   "members": [
+    {
+     "slug": "washed-baggy-jeans",
+     "title": "Washed baggy jeans - Catch EG",
+     "colour": "",
+     "price": "1,039 EGP",
+     "image": "cut/t/washed-baggy-jeans.webp",
+     "sizes": [
+      "29",
+      "30",
+      "31",
+      "36"
+     ]
+    },
+    {
+     "slug": "washed-baggy-jeans--jeans",
+     "title": "Washed baggy jeans - Catch EG",
+     "colour": "",
+     "price": "1,203 EGP",
+     "image": "cut/t/washed-baggy-jeans--jeans.webp",
+     "sizes": [
+      "29",
+      "30",
+      "31",
+      "32",
+      "34",
+      "36"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Water repellent wide leg pants",
+   "label": "Azadoura",
+   "name": "Water repellent wide leg pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "water-repellent-wide-leg-pants-army-green",
+     "title": "Water repellent wide leg pants, army green - Azadoura",
+     "colour": "army green",
+     "price": "649 EGP",
+     "image": "cut/t/water-repellent-wide-leg-pants-army-green.webp",
+     "sizes": [
+      "S",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "water-repellent-wide-leg-pants-black",
+     "title": "Water repellent wide leg pants, black - Azadoura",
+     "colour": "black",
+     "price": "649 EGP",
+     "image": "cut/t/water-repellent-wide-leg-pants-black.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "water-repellent-wide-leg-pants-navy-blue",
+     "title": "Water repellent wide leg pants, navy blue - Azadoura",
+     "colour": "navy blue",
+     "price": "649 EGP",
+     "image": "cut/t/water-repellent-wide-leg-pants-navy-blue.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Wide leg linen pants",
+   "label": "Azadoura",
+   "name": "Wide leg linen pants",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "wide-leg-linen-pants-beige",
+     "title": "Wide leg linen pants, beige - Azadoura",
+     "colour": "beige",
+     "price": "519 EGP",
+     "image": "cut/t/wide-leg-linen-pants-beige.webp",
+     "sizes": [
+      "M"
+     ]
+    },
+    {
+     "slug": "wide-leg-linen-pants-black",
+     "title": "Wide leg linen pants, black - Azadoura",
+     "colour": "black",
+     "price": "519 EGP",
+     "image": "cut/t/wide-leg-linen-pants-black.webp",
+     "sizes": [
+      "S",
+      "M"
+     ]
+    },
+    {
+     "slug": "wide-leg-linen-pants-pink",
+     "title": "Wide leg linen pants, pink - Azadoura",
+     "colour": "pink",
+     "price": "519 EGP",
+     "image": "cut/t/wide-leg-linen-pants-pink.webp",
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "slug": "wide-leg-linen-pants-white",
+     "title": "Wide leg linen pants, white - Azadoura",
+     "colour": "white",
+     "price": "519 EGP",
+     "image": "cut/t/wide-leg-linen-pants-white.webp",
+     "sizes": [
+      "S",
+      "M"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "Azadoura | Wide leg trousers",
+   "label": "Azadoura",
+   "name": "Wide leg trousers",
+   "colour_variants": true,
+   "members": [
+    {
+     "slug": "wide-leg-trousers-fuchsia",
+     "title": "Wide leg trousers, fuchsia - Azadoura",
+     "colour": "fuchsia",
+     "price": "389 EGP",
+     "image": "cut/t/wide-leg-trousers-fuchsia.webp",
+     "sizes": [
+      "S"
+     ]
+    },
+    {
+     "slug": "wide-leg-trousers-green",
+     "title": "Wide leg trousers, green - Azadoura",
+     "colour": "green",
+     "price": "389 EGP",
+     "image": "cut/t/wide-leg-trousers-green.webp",
+     "sizes": [
+      "S"
+     ]
+    }
+   ]
+  }
+ ]
+}
