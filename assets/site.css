@@ -12,7 +12,7 @@
   --ok: #6f8f6a;
 }
 * { box-sizing: border-box; }
-html, body { margin: 0; padding: 0; background: var(--ink); color: var(--off); overflow-x: hidden; }
+html, body { margin: 0; padding: 0; background: var(--ink); color: var(--off); overflow-x: clip; }
 * { min-width: 0; }
 body {
   font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
