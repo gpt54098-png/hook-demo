@@ -21,6 +21,51 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
     return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function bag() { return read(BAG, []); }
+  // the whole catalogue is fetched only when a tile is tapped, never inlined
+  var CATP = null;
+  function ensureCat() {
+    if (!CATP) CATP = fetch('catalogue.json').then(function (r) { return r.json(); });
+    return CATP;
+  }
+  function cardHTML(it) {
+    return '<a class="card" href="p/' + it.s + '.html" data-brand="' + esc(it.b) + '" data-shape="' + esc(it.h) +
+      '" data-g="' + esc(it.g || '') + '">' +
+      '<div class="well stage-well"><img src="' + esc(it.i) + '" alt="' + esc(it.t) + '" class="cut" loading="lazy" decoding="async">' +
+      (it.st ? '<span class="shape-tag">' + esc(it.st) + '</span>' : '') + '</div>' +
+      '<div class="name">' + esc(it.t) + '</div>' +
+      '<div class="row"><span class="price">' + esc(it.p) + '</span><span class="ship">' + esc(it.w) + '</span></div></a>';
+  }
+  function paintFiltered() {
+    ensureCat().then(function (cat) {
+      var v = cat.filter(function (it) {
+        return (!state.brand || nz(it.b) === nz(state.brand)) &&
+               (!state.shape || it.h === state.shape) &&
+               (!state.g || it.g === state.g);
+      });
+      var pages = Math.max(1, Math.ceil(v.length / PAGE));
+      if (state.page > pages) state.page = pages;
+      var a = (state.page - 1) * PAGE;
+      document.getElementById('grid').innerHTML = v.slice(a, a + PAGE).map(cardHTML).join('');
+      var fs = document.getElementById('browse-result');
+      if (fs) {
+        fs.hidden = false;
+        fs.textContent = v.length + ' pairs \u00b7 from ' +
+          new Set(v.map(function (x) { return x.b; })).size + ' labels';
+      }
+      var total = document.querySelector('.browse-total');
+      if (total) total.style.display = 'none';
+      var pi = document.getElementById('pagerinfo');
+      if (pi) pi.textContent = pages > 1 ? 'page ' + state.page + ' of ' + pages : '';
+      var pager = document.getElementById('pager');
+      if (pager) {
+        pager.innerHTML = pages > 1 ? Array.from({ length: pages }, function (_, n) {
+          return '<a class="page-btn' + (n + 1 === state.page ? ' on' : '') + '" href="#" data-page="' + (n + 1) + '">' + (n + 1) + '</a>';
+        }).join('') : '';
+      }
+      paintChips();
+      window.__painted = 1;
+    });
+  }
   // one normal form for both sides: the tile carries a URL-encoded label, the card the label itself
   function dv(s) { try { return decodeURIComponent(String(s).replace(/\+/g, ' ')); } catch (e) { return String(s); } }
   function nz(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
@@ -68,6 +113,16 @@
 
 
   function render(push) {
+      var on = state.brand || state.shape || state.g;
+      if (!on) {
+        if (window.__painted) { location.href = './'; return; }
+        var f0 = document.getElementById('browse-result');
+        if (f0) { f0.hidden = true; f0.textContent = ''; }
+        var t0 = document.querySelector('.browse-total');
+        if (t0) t0.style.display = '';
+        return;
+      }
+      if (document.getElementById('grid')) { paintFiltered(); return; }
       var v = shown();
       var pages = Math.max(1, Math.ceil(v.length / PAGE));
       if (state.page > pages) state.page = pages;
